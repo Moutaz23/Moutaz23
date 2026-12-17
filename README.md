@@ -1,5 +1,13 @@
 ## Projekte
 
+### FinanceHub
+
+Webanwendung zur Verwaltung von Einnahmen, Ausgaben und Abonnements.
+
+Technologien: JavaScript · Node.js · Express · EJS · SQLite · Sequelize · Bootstrap
+
+[Repository](https://github.com/Moutaz23/FinanceHub)
+
 ### Kursbuchungs-Manager
 
 Laravel-Anwendung zur Verwaltung von Kursen, Schülern und Kursbuchungen.
