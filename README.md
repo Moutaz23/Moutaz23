@@ -1,33 +1,43 @@
+# Moutaz Radwan
+
+Fachinformatiker für Anwendungsentwicklung (IHK) aus Oldenburg.
+
+Während meiner Ausbildung bei Agentur77 habe ich an Webanwendungen mit Laravel und Vue.js gearbeitet, REST-APIs angebunden und mit Datenbanken gearbeitet. Auch das Testen und die Fehlerbehebung gehörten dazu.
+
+Aktuell mache ich bei alfatraining eine Weiterbildung in der Full-Stack-Entwicklung. Nach JavaScript, Node.js und Express beschäftige ich mich gerade mit React und TypeScript. Anschließend folgt PHP mit Laravel.
+
+**Ich suche voraussichtlich ab April 2027 eine Stelle in der Webentwicklung – in Oldenburg, Bremen oder remote.**
+
+## Technologien
+
+- **Frontend:** JavaScript, Vue.js, HTML, CSS, SCSS, Bootstrap
+- **Backend:** PHP, Laravel, Node.js, Express, REST-APIs
+- **Datenbanken:** MySQL, MariaDB, SQLite
+- **Tools:** Git, GitHub, Docker, Linux
+- **Aktuell in der Weiterbildung:** React mit TypeScript
+
 ## Projekte
 
-### FinanceHub
+### [FinanceHub](https://github.com/Moutaz23/FinanceHub)
+Ein Finanzmanager für Einnahmen, Ausgaben und Abonnements. Mit Dashboard, Filtern und einer SQLite-Datenbank.
 
-Webanwendung zur Verwaltung von Einnahmen, Ausgaben und Abonnements.
+**JavaScript · Node.js · Express · EJS · SQLite · Sequelize · Bootstrap**
 
-Technologien: JavaScript · Node.js · Express · EJS · SQLite · Sequelize · Bootstrap
+### [Kursbuchungs-Manager](https://github.com/Moutaz23/course-booking-manager)
+Eine Laravel-Anwendung zur Verwaltung von Kursen, Schülern und Buchungen. Mit Login und unterschiedlichen Benutzerrollen.
 
-[Repository](https://github.com/Moutaz23/FinanceHub)
+**PHP · Laravel · MySQL · Blade · Bootstrap**
 
-### Kursbuchungs-Manager
+### [Excel Data Viewer PHP](https://github.com/Moutaz23/excel-data-viewer-php)
+Liest Excel-Dateien ein und zeigt die Daten in einer durchsuchbaren und sortierbaren Tabelle an.
 
-Laravel-Anwendung zur Verwaltung von Kursen, Schülern und Kursbuchungen.
+**PHP · PhpSpreadsheet · JavaScript · Grid.js · Bootstrap**
 
-**Technologien:** PHP · Laravel · MySQL · Blade · Bootstrap
+### [FrischKorb](https://github.com/Moutaz23/frischkorb)
+Ein kleiner Online-Shop mit Produktsuche, Kategorien, Sortierung und Warenkorb.
 
-[Repository](https://github.com/Moutaz23/course-booking-manager)
+**HTML · CSS · JavaScript · JSON · Bootstrap**
 
-### Excel Data Viewer PHP
+## Kontakt
 
-PHP-Anwendung zum Einlesen und Anzeigen von Excel-Daten in einer interaktiven Tabelle.
-
-**Technologien:** PHP · PhpSpreadsheet · JavaScript · Grid.js · Bootstrap
-
-[Repository](https://github.com/Moutaz23/excel-data-viewer-php)
-
-### FrischKorb
-
-Kleiner Online-Shop mit Produktsuche, Kategorie-Filtern, Sortierung und Warenkorb mit Mengensteuerung.
-
-**Technologien:** HTML · CSS · JavaScript · AJAX · JSON · Bootstrap
-
-[Repository](https://github.com/Moutaz23/frischkorb)
+[LinkedIn](https://www.linkedin.com/in/moutaz-radwan-dev)
