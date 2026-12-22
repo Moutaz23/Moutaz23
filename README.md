@@ -21,22 +21,22 @@ Aktuell mache ich bei alfatraining eine Weiterbildung in der Full-Stack-Entwickl
 ### [FinanceHub](https://github.com/Moutaz23/FinanceHub)
 Ein Finanzmanager für Einnahmen, Ausgaben und Abonnements. Mit Dashboard, Filtern und einer SQLite-Datenbank.
 
-**JavaScript · Node.js · Express · EJS · SQLite · Sequelize · Bootstrap**
+**JavaScript - Node.js - Express - EJS - SQLite - Sequelize - Bootstrap**
 
 ### [Kursbuchungs-Manager](https://github.com/Moutaz23/course-booking-manager)
 Eine Laravel-Anwendung zur Verwaltung von Kursen, Schülern und Buchungen. Mit Login und unterschiedlichen Benutzerrollen.
 
-**PHP · Laravel · MySQL · Blade · Bootstrap**
+**PHP - Laravel - MySQL - Blade - Bootstrap**
 
 ### [Excel Data Viewer PHP](https://github.com/Moutaz23/excel-data-viewer-php)
 Liest Excel-Dateien ein und zeigt die Daten in einer durchsuchbaren und sortierbaren Tabelle an.
 
-**PHP · PhpSpreadsheet · JavaScript · Grid.js · Bootstrap**
+**PHP - PhpSpreadsheet - JavaScript - Grid.js - Bootstrap**
 
 ### [FrischKorb](https://github.com/Moutaz23/frischkorb)
 Ein kleiner Online-Shop mit Produktsuche, Kategorien, Sortierung und Warenkorb.
 
-**HTML · CSS · JavaScript · JSON · Bootstrap**
+**HTML - CSS - JavaScript - JSON - Bootstrap**
 
 ## Kontakt
 
